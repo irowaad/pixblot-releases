@@ -1,0 +1,9 @@
+# Never commit APKs, keystores, or OS junk to git
+*.apk
+*.aab
+*.jks
+*.keystore
+key.properties
+.DS_Store
+Thumbs.db
+
